@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Диана Абдрахман — будущий Data Engineer</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Диана Абдрахман — студентка 3 курса KBTU, дизайнер и будущий data engineer. Образование, проекты, достижения и контакты.">
+  <meta name="theme-color" content="#0b0a12">
+  <meta property="og:title" data-i18n-attr="content:meta.title" content="Диана Абдрахман — будущий Data Engineer">
+  <meta property="og:description" data-i18n-attr="content:meta.description" content="Диана Абдрахман — студентка 3 курса KBTU, дизайнер и будущий data engineer.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Перейти к содержимому</a>
+
+  <div class="bg-glow" aria-hidden="true">
+    <span class="glow glow--purple"></span>
+    <span class="glow glow--green"></span>
+    <span class="glow glow--pink"></span>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Diana Abdrakhman">DA<span>.</span></a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">Обо мне</a></li>
+          <li><a href="#education" data-i18n="nav.education">Образование</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Опыт</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Проекты</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Планы</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:ui.language" aria-label="Язык">
+          <button type="button" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" data-lang="ru" lang="ru" aria-pressed="true">РУС</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">ENG</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+          <span class="sr-only" data-i18n="ui.menu">Меню</span>
+          <span class="burger" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow">Привет, я Диана · студентка 3 курса KBTU</p>
+      <h1 id="hero-title" class="hero-title reveal">
+        <span class="line" data-i18n="hero.title1">Будущий</span>
+        <span class="line gradient-text">Data Engineer.</span>
+      </h1>
+
+      <div class="hero-grid">
+        <div class="stats">
+          <div class="stat glass reveal">
+            <strong data-i18n="stats.year.value">3 курс</strong>
+            <span data-i18n="stats.year.label">KBTU, ВТиПО</span>
+          </div>
+          <div class="stat glass reveal">
+            <strong data-i18n="stats.olymp.value">1 и 2</strong>
+            <span data-i18n="stats.olymp.label">места на областных олимпиадах по математике</span>
+          </div>
+        </div>
+
+        <div class="orb-wrap">
+          <img class="orb" src="assets/orb.svg" alt="" width="500" height="500">
+          <picture class="avatar">
+            <source srcset="assets/img/avatar.webp" type="image/webp">
+            <img src="assets/img/avatar.jpg" width="500" height="500" data-i18n-attr="alt:img.avatar" alt="Портрет Дианы Абдрахман">
+          </picture>
+          <span class="bubble b1" aria-hidden="true"></span><span class="bubble b2" aria-hidden="true"></span>
+          <span class="bubble b3" aria-hidden="true"></span><span class="bubble b4" aria-hidden="true"></span>
+          <span class="bubble b5" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero-side reveal">
+          <p data-i18n="hero.text">Учусь на ВТиПО в KBTU, рисую, проектирую интерфейсы и уверенно двигаюсь в сторону data engineering.</p>
+          <div class="hero-cta">
+            <a class="btn btn--light" href="#projects" data-i18n="hero.cta1">Смотреть проекты</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2">Связаться</a>
+          </div>
+          <div class="stat glass">
+            <strong>3</strong>
+            <span data-i18n="stats.startups.label">стартапа в инкубаторе KBTU</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Data Engineering</span><i>✦</i><span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>UI/UX</span><i>✦</i><span>3D</span><i>✦</i><span>AI</span><i>✦</i><span>Startups</span><i>✦</i><span>Art</span><i>✦</i>
+        <span>Data Engineering</span><i>✦</i><span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>UI/UX</span><i>✦</i><span>3D</span><i>✦</i><span>AI</span><i>✦</i><span>Startups</span><i>✦</i><span>Art</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container" aria-labelledby="about-title">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2 id="about-title" data-i18n="about.title">Обо мне</h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead reveal" data-i18n="about.text">Я Диана Абдрахман, родом из Тараза. Мне нравится, когда логика встречается с визуалом: я пишу код и работаю с данными, а в свободное время рисую и придумываю дизайн. Сейчас целенаправленно развиваюсь в data engineering.</p>
+        <div class="reveal">
+          <h3 class="mini-title" data-i18n="about.hobbies">Интересы и хобби</h3>
+          <ul class="chips">
+            <li data-i18n="hobby.drawing">Рисование</li>
+            <li data-i18n="hobby.design">Дизайн</li>
+            <li data-i18n="hobby.code">Программирование</li>
+            <li data-i18n="hobby.data">Данные</li>
+            <li data-i18n="hobby.3d">3D-моделирование</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section container" aria-labelledby="edu-title">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2 id="edu-title" data-i18n="edu.title">Образование</h2>
+      </div>
+
+      <div class="cards-2">
+        <article class="card glass reveal">
+          <span class="card-tag" data-i18n="edu.kbtu.tag">Университет · сейчас</span>
+          <h3>KBTU</h3>
+          <p class="muted" data-i18n="edu.kbtu.name">Казахстанско-Британский технический университет</p>
+          <p data-i18n="edu.kbtu.major">Специальность: Вычислительная техника и программное обеспечение (ВТиПО)</p>
+          <p class="muted" data-i18n="edu.kbtu.meta">3 курс · Алматы</p>
+        </article>
+        <article class="card glass reveal">
+          <span class="card-tag" data-i18n="edu.school.tag">Школа</span>
+          <h3 data-i18n="edu.school.name">Средняя школа №48</h3>
+          <p class="muted" data-i18n="edu.school.city">Тараз</p>
+          <p data-i18n="edu.school.text">Окончила школу. Участвовала в олимпиадах по математике и брала призовые места на уровне области.</p>
+        </article>
+      </div>
+
+      <h3 class="sub-title reveal" data-i18n="courses.title">Пройденные курсы</h3>
+      <p class="muted reveal" data-i18n="courses.note">Все обязательные дисциплины прошлых семестров успешно закрыты. Ниже — элективы и курсы, которые я проходила дополнительно.</p>
+      <div class="cards-4">
+        <article class="card card--sm glass reveal">
+          <span class="pill pill--purple" data-i18n="courses.elective">Электив</span>
+          <h4 data-i18n="courses.ai.name">Искусственный интеллект</h4>
+          <p data-i18n="courses.ai.text">Элективный курс об основных методах и идеях искусственного интеллекта.</p>
+        </article>
+        <article class="card card--sm glass reveal">
+          <span class="pill pill--purple" data-i18n="courses.elective">Электив</span>
+          <h4 data-i18n="courses.3d.name">3D-моделирование</h4>
+          <p data-i18n="courses.3d.text">Элективный курс о моделировании и визуализации объектов в 3D.</p>
+        </article>
+        <article class="card card--sm glass reveal">
+          <span class="pill pill--green" data-i18n="courses.audit">Вольный слушатель</span>
+          <h4 data-i18n="courses.startup.name">Стартап-курс</h4>
+          <p data-i18n="courses.startup.text">Посещала с разрешения преподавателя: путь от идеи до продукта.</p>
+        </article>
+        <article class="card card--sm glass reveal">
+          <span class="pill pill--green" data-i18n="courses.audit">Вольный слушатель</span>
+          <h4 data-i18n="courses.icpc.name">Подготовка к ICPC</h4>
+          <p data-i18n="courses.icpc.text">Посещала с разрешения преподавателя: алгоритмы и олимпиадное программирование.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section container" aria-labelledby="ach-title">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2 id="ach-title" data-i18n="ach.title">Достижения</h2>
+      </div>
+      <div class="cards-3">
+        <article class="card glass reveal ach">
+          <span class="ach-icon" aria-hidden="true">∑</span>
+          <h3 data-i18n="ach.olymp.name">Олимпиады по математике</h3>
+          <p data-i18n="ach.olymp.text">1 и 2 места на областном уровне (Жамбылская область) в школьные годы.</p>
+        </article>
+        <article class="card glass reveal ach">
+          <span class="ach-icon" aria-hidden="true">⚡</span>
+          <h3 data-i18n="ach.hack.name">Хакатон Colosseum</h3>
+          <p data-i18n="ach.hack.text">Наша команда прошла отбор по Алматы. Ждём итоговых результатов.</p>
+        </article>
+        <article class="card glass reveal ach">
+          <span class="ach-icon" aria-hidden="true">{ }</span>
+          <h3 data-i18n="ach.icpc.name">Соревнования ICPC</h3>
+          <p data-i18n="ach.icpc.text">Участвовала на 1–2 курсах. Призового места не было, но опыт получила отличный.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container" aria-labelledby="exp-title">
+      <div class="section-head reveal">
+        <span class="section-num">04</span>
+        <h2 id="exp-title" data-i18n="exp.title">Опыт и активности</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="tl-role" data-i18n="exp.intern.role">Стажировка</span>
+          <h3>QBI Analytics</h3>
+          <p data-i18n="exp.intern.text">Стажировка в аналитической компании — первый опыт работы с данными в реальной команде.</p>
+        </li>
+        <li class="reveal">
+          <span class="tl-role" data-i18n="exp.incub.role">Дизайнер</span>
+          <h3>KBTU Startup Incubator</h3>
+          <p data-i18n="exp.incub.text">Дизайнер в клубе-инкубаторе. Сейчас работаю с тремя стартапами: платформой для инвестиций, трекером и сервисом для креаторов.</p>
+        </li>
+        <li class="reveal">
+          <span class="tl-role" data-i18n="exp.free.role">Фриланс</span>
+          <h3 data-i18n="exp.free.name">Сайт для компании</h3>
+          <p data-i18n="exp.free.text">Разрабатываю сайт для компании на заказ.</p>
+        </li>
+        <li class="reveal">
+          <span class="tl-role" data-i18n="exp.vol.role">Волонтёр</span>
+          <h3>Almaty Marathon 2026</h3>
+          <p data-i18n="exp.vol.text">Помогала в организации марафона в качестве волонтёра.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container" aria-labelledby="proj-title">
+      <div class="section-head reveal">
+        <span class="section-num">05</span>
+        <h2 id="proj-title" data-i18n="proj.title">Проекты</h2>
+      </div>
+      <p class="muted reveal" data-i18n="proj.sub">Избранные репозитории с моего GitHub.</p>
+      <div class="cards-3 projects">
+        <a class="card glass project reveal project--featured" href="https://github.com/Dikossia/DAL" target="_blank" rel="noopener noreferrer">
+          <span class="lang-dot" style="--c:#9945ff">Node.js · TypeScript · Solana</span>
+          <h3>DAL</h3>
+          <p data-i18n="proj.dal">Маркетплейс инвестиционных знаний с проверяемыми прогнозами на Solana: курсы экспертов, сигналы, NFT-сертификаты и ИИ-советник. Проект для Solana National Hackathon 2026.</p>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card glass project reveal" href="https://github.com/Dikossia/Bridal-Bliss" target="_blank" rel="noopener noreferrer">
+          <span class="lang-dot" style="--c:#0c4b33">Django · PostgreSQL · Docker</span>
+          <h3>Bridal-Bliss</h3>
+          <p data-i18n="proj.bridal">Система аренды свадебных платьев: регистрация, JWT-авторизация, защита от CSRF, ограничение запросов и ежедневные бэкапы.</p>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card glass project reveal" href="https://github.com/Dikossia/Web-Dev-Project" target="_blank" rel="noopener noreferrer">
+          <span class="lang-dot" style="--c:#3178c6">Angular · Django REST</span>
+          <h3>Web-Dev-Project</h3>
+          <p data-i18n="proj.webdev">Inventory Shop — магазин с витриной и админ-панелью: каталог, корзина, заказы и аналитика. Командный проект, моя часть — backend.</p>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card glass project reveal" href="https://github.com/Dikossia/SPORTportal" target="_blank" rel="noopener noreferrer">
+          <span class="lang-dot" style="--c:#f1e05a">Node.js · JavaScript</span>
+          <h3>SPORTportal</h3>
+          <p data-i18n="proj.sport">Спортивный веб-портал на Node.js: клиентская часть, сервер и бот.</p>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card glass project reveal" href="https://github.com/Dikossia/GDG" target="_blank" rel="noopener noreferrer">
+          <span class="lang-dot" style="--c:#3572a5">Python</span>
+          <h3>GDG</h3>
+          <p data-i18n="proj.gdg">Задание от GDG (Google Developer Groups): мини-проекты «xo» и «ocean» на Python.</p>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <a class="btn btn--ghost reveal all-projects" href="https://github.com/Dikossia" target="_blank" rel="noopener noreferrer" data-i18n="proj.all">Все проекты на GitHub ↗</a>
+    </section>
+
+    <!-- PLANS -->
+    <section id="plans" class="section container" aria-labelledby="plans-title">
+      <div class="section-head reveal">
+        <span class="section-num">06</span>
+        <h2 id="plans-title" data-i18n="plans.title">Планы</h2>
+      </div>
+      <div class="plans glass reveal">
+        <p class="lead" data-i18n="plans.text">Моя цель — стать data engineer и строить надёжные пайплайны и хранилища данных. Сейчас я активно изучаю это направление, а в будущем мечтаю работать в Google.</p>
+        <ol class="steps">
+          <li><span data-i18n="plans.s1.k">Сейчас</span><strong data-i18n="plans.s1.v">Активно изучаю data engineering</strong></li>
+          <li><span data-i18n="plans.s2.k">Дальше</span><strong data-i18n="plans.s2.v">Реальные проекты и опыт работы с данными</strong></li>
+          <li><span data-i18n="plans.s3.k">Мечта</span><strong data-i18n="plans.s3.v">Работа в Google</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="moments" class="section container" aria-labelledby="gal-title">
+      <div class="section-head reveal">
+        <span class="section-num">07</span>
+        <h2 id="gal-title" data-i18n="gal.title">Моменты</h2>
+      </div>
+      <p class="muted reveal" data-i18n="gal.sub">Горы, бильярд и кофе — так я перезагружаюсь между кодом и дизайном.</p>
+      <div class="gallery">
+        <figure class="shot shot--1 reveal">
+          <picture>
+            <source srcset="assets/img/lake.webp" type="image/webp">
+            <img src="assets/img/lake.jpg" width="900" height="1125" loading="lazy" decoding="async" data-i18n-attr="alt:gal.lake.alt" alt="Диана сидит на камнях у бирюзового горного озера">
+          </picture>
+          <figcaption data-i18n="gal.lake.cap">У горного озера</figcaption>
+        </figure>
+        <figure class="shot shot--2 reveal">
+          <picture>
+            <source srcset="assets/img/billiards.webp" type="image/webp">
+            <img src="assets/img/billiards.jpg" width="900" height="1125" loading="lazy" decoding="async" data-i18n-attr="alt:gal.billiards.alt" alt="Диана прицеливается кием за бильярдным столом">
+          </picture>
+          <figcaption data-i18n="gal.billiards.cap">Бильярд — тренировка точности</figcaption>
+        </figure>
+        <figure class="shot shot--3 reveal">
+          <picture>
+            <source srcset="assets/img/mountains.webp" type="image/webp">
+            <img src="assets/img/mountains.jpg" width="900" height="1125" loading="lazy" decoding="async" data-i18n-attr="alt:gal.mountains.alt" alt="Диана в красном кардигане на смотровой площадке в горах">
+          </picture>
+          <figcaption data-i18n="gal.mountains.cap">Осень в горах</figcaption>
+        </figure>
+        <figure class="shot shot--4 reveal">
+          <picture>
+            <source srcset="assets/img/cap.webp" type="image/webp">
+            <img src="assets/img/cap.jpg" width="900" height="1125" loading="lazy" decoding="async" data-i18n-attr="alt:gal.cap.alt" alt="Диана в кепке на фоне зелёных гор">
+          </picture>
+          <figcaption data-i18n="gal.cap.cap">Прогулка в горах</figcaption>
+        </figure>
+        <figure class="shot shot--5 reveal">
+          <picture>
+            <source srcset="assets/img/cafe.webp" type="image/webp">
+            <img src="assets/img/cafe.jpg" width="900" height="1125" loading="lazy" decoding="async" data-i18n-attr="alt:gal.cafe.alt" alt="Портрет Дианы в чёрной кофте в кафе">
+          </picture>
+          <figcaption data-i18n="gal.cafe.cap">Кофе-брейк</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container" aria-labelledby="contact-title">
+      <div class="contact glass reveal">
+        <h2 id="contact-title" class="contact-title"><span data-i18n="contact.title1">Будем</span> <span class="gradient-text" data-i18n="contact.title2">на связи.</span></h2>
+        <p data-i18n="contact.text">Пишите по поводу проектов, стартапов или стажировок — с радостью отвечу.</p>
+        <div class="contact-links">
+          <a class="btn btn--light" id="email-link" href="#contact" data-user="dicontiii" data-domain="gmail.com">
+            <span aria-hidden="true">✉</span> <span class="email-text">dicontiii [at] gmail.com</span>
+          </a>
+          <a class="btn btn--ghost" href="https://github.com/Dikossia" target="_blank" rel="noopener noreferrer">GitHub · Dikossia ↗</a>
+        </div>
+      </div>
+
+      <aside class="privacy reveal" aria-labelledby="privacy-title">
+        <h3 id="privacy-title" data-i18n="privacy.title">Конфиденциальность</h3>
+        <p data-i18n="privacy.text">Этот сайт не собирает персональные данные и не использует cookies. Выбранный язык хранится только в вашем браузере. Здесь нет домашнего адреса, телефона, оценок и документов — только то, чем я готова делиться публично.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.text">© 2026 Диана Абдрахман. Сделано с помощью ИИ и проверено вручную.</p>
+      <a href="#top" data-i18n="ui.top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
