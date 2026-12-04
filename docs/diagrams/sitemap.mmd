@@ -1,0 +1,14 @@
+%% Sitemap: one-page site with anchor sections, available in kk / ru / en
+flowchart LR
+    ROOT["dabdr.free.nf<br/>?lang=kk | ru | en"]
+    ROOT --> HERO["#top · Hero<br/>name, goal, stats, photo"]
+    ROOT --> ABOUT["#about · About<br/>bio, hobbies"]
+    ROOT --> EDU["#education · Education<br/>KBTU, school, courses"]
+    ROOT --> ACH["#achievements<br/>olympiads, hackathon, ICPC"]
+    ROOT --> EXP["#experience<br/>internship, incubator,<br/>freelance, volunteering"]
+    ROOT --> PROJ["#projects<br/>DAL, Bridal-Bliss, Web-Dev,<br/>SPORTportal, GDG"]
+    ROOT --> PLANS["#plans<br/>data engineering → Google"]
+    ROOT --> MOM["#moments<br/>photo gallery"]
+    ROOT --> CONT["#contact<br/>e-mail, GitHub, privacy"]
+    ROOT -.-> E404["404.html<br/>trilingual error page"]
+    PROJ -.->|external| GH["github.com/Dikossia/*"]

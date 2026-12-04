@@ -1,0 +1,32 @@
+%% UML-style component diagram: static site architecture (deployment on InfinityFree)
+flowchart LR
+    subgraph Client["Visitor's browser"]
+        direction TB
+        HTML["«component»<br/>index.html<br/>semantic markup + RU fallback"]
+        CSS["«component»<br/>css/style.css<br/>theme, layout, breakpoints"]
+        I18N["«component»<br/>js/i18n.js<br/>kk / ru / en dictionary"]
+        MAIN["«component»<br/>js/main.js<br/>language switcher, menu,<br/>reveal, e-mail assembly"]
+        ASSETS["«artifact»<br/>assets/<br/>orb.svg, favicon.svg,<br/>photos .webp + .jpg"]
+        LS[("localStorage<br/>site-lang")]
+        MAIN -->|reads| I18N
+        MAIN -->|updates DOM| HTML
+        HTML -->|links| CSS
+        HTML -->|loads| ASSETS
+        MAIN -->|saves / reads| LS
+    end
+
+    subgraph Host["InfinityFree hosting (dabdr.free.nf)"]
+        direction TB
+        HT["«config»<br/>.htaccess<br/>HTTPS redirect, headers,<br/>cache, 404"]
+        DOCS["htdocs/<br/>static files"]
+        E404["404.html"]
+        HT --> DOCS
+        HT --> E404
+    end
+
+    GF["Google Fonts<br/>Unbounded, Manrope (OFL)"]
+    GH["GitHub<br/>Dikossia/Da<br/>source + tag v1.0"]
+
+    Client -->|HTTPS GET| Host
+    HTML -->|link stylesheet| GF
+    GH -.->|release uploaded via File Manager| DOCS

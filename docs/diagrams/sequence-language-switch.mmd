@@ -1,0 +1,28 @@
+%% UML sequence diagram: visitor switches the site language (US-01, FR-02, FR-03)
+sequenceDiagram
+    autonumber
+    actor V as Visitor
+    participant B as Browser
+    participant H as index.html (DOM)
+    participant M as main.js
+    participant D as i18n.js (window.I18N)
+    participant S as localStorage
+
+    V->>B: Open https://dabdr.free.nf/
+    B->>H: Load HTML (Russian fallback text)
+    B->>D: Load translation dictionary
+    B->>M: Run main.js
+    M->>M: initialLang(): ?lang= → saved → browser → "ru"
+    M->>S: getItem("site-lang") (try/catch)
+    S-->>M: "kk" | null
+    M->>D: Read I18N[lang]
+    M->>H: Replace [data-i18n] text and [data-i18n-attr] attributes
+    M->>H: Set <html lang>, <title>, meta description, aria-pressed
+
+    V->>H: Click "ENG" button
+    H->>M: click event (data-lang="en")
+    M->>D: Read I18N["en"]
+    M->>H: Update all translated text and attributes
+    M->>B: history.replaceState(?lang=en)
+    M->>S: setItem("site-lang", "en") (try/catch)
+    H-->>V: Page shown in English, same scroll position
