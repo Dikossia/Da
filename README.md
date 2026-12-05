@@ -46,6 +46,10 @@ python3 -m http.server 8000
 4. In the control panel, turn on the free SSL certificate for the subdomain and wait until it is issued.
 5. Open `https://<your-subdomain>/` and test every language, link, image and the mobile layout.
 
+## Releases and caching
+
+CSS and JS are cached by browsers for 7 days (`.htaccess`). When `css/` or `js/` files change, bump the `?v=` query in `index.html` (e.g. `?v=1.1.1`) so visitors load the new files.
+
 ## Privacy
 
 - No analytics, advertising cookies, forms or server-side code; no personal data is collected.
