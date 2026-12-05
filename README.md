@@ -27,7 +27,7 @@ assets/img/         author's own photos, resized, EXIF/GPS metadata removed (.we
 2. `js/i18n.js` holds `window.I18N = { kk: {...}, ru: {...}, en: {...} }`.
 3. `main.js` picks the language in this order: `?lang=` URL parameter → value saved in `localStorage` → browser language → `ru`.
 4. On switch it updates the text, `<html lang>`, `<title>`, meta description and `aria-pressed` on the buttons, and writes `?lang=` into the URL so a link can be shared in a specific language.
-5. Without JavaScript the page still shows complete Russian content.
+5. Without JavaScript the page still shows complete Russian content (reveal animations are only enabled when the `js` class is present on `<html>`).
 
 ## Run locally
 
@@ -48,7 +48,8 @@ python3 -m http.server 8000
 
 ## Privacy
 
-- No cookies, analytics, forms or server-side code; no personal data is collected.
+- No analytics, advertising cookies, forms or server-side code; no personal data is collected.
+- The host (InfinityFree) sets a technical `__test` anti-bot cookie; fonts load from Google Fonts. Both are stated in the on-page privacy note.
 - Only the language choice is stored in the visitor's own browser (`localStorage`).
 - No home address, phone number, grades or documents are published.
 - Photos are the author's own; all metadata (including GPS location) was removed before upload.
