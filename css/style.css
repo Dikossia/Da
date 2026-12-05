@@ -256,8 +256,9 @@ p { margin: 0 0 1em; }
 .footer-inner a:hover { color: var(--text); }
 
 /* reveal animation */
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity: 1; transform: none; }
+/* hidden only when JS runs (class "js" set in <head>), so content stays visible without JS */
+.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.visible { opacity: 1; transform: none; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1020px) {
@@ -265,7 +266,8 @@ p { margin: 0 0 1em; }
   .cards-4 { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 900px) {
+/* collapse navigation into the menu button before it can wrap (kk labels are longest) */
+@media (max-width: 1060px) {
   .menu-toggle { display: inline-block; }
   .main-nav {
     position: fixed; inset: 74px 0 0 0; background: rgba(11, 10, 18, .97);
@@ -276,6 +278,9 @@ p { margin: 0 0 1em; }
   .main-nav ul { flex-direction: column; padding: 40px 24px; gap: 26px; }
   .main-nav a { font-size: 1.3rem; font-family: var(--font-display); color: var(--text); letter-spacing: 0; text-transform: none; }
 
+}
+
+@media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; text-align: center; }
   .orb-wrap { order: -1; max-width: 340px; }
   .stats { grid-template-columns: 1fr 1fr; }
@@ -303,7 +308,7 @@ p { margin: 0 0 1em; }
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; transform: none; }
 }
 
 /* ---------- avatar photo ---------- */
@@ -320,7 +325,7 @@ p { margin: 0 0 1em; }
   aspect-ratio: 4 / 5;
 }
 .shot:nth-child(3n+2) { transform: translateY(40px); }
-.shot.reveal.visible:nth-child(3n+2) { transform: translateY(40px); }
+.js .shot.reveal.visible:nth-child(3n+2) { transform: translateY(40px); }
 .shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease, filter .6s ease; filter: saturate(.92); }
 .shot:hover img { transform: scale(1.05); filter: saturate(1.05); }
 .shot::after {

@@ -14,6 +14,7 @@ window.I18N = {
     "nav.experience": "Тәжірибе",
     "nav.projects": "Жобалар",
     "nav.plans": "Жоспарлар",
+    "nav.moments": "Сәттер",
     "nav.contact": "Байланыс",
 
     "hero.eyebrow": "Сәлем, мен Диана · KBTU 3-курс студенті",
@@ -102,7 +103,7 @@ window.I18N = {
     "contact.text": "Жобалар, стартаптар немесе тағылымдама бойынша жазыңыз — қуана жауап беремін.",
 
     "privacy.title": "Құпиялылық",
-    "privacy.text": "Бұл сайт жеке деректерді жинамайды және cookie қолданбайды. Таңдалған тіл тек сіздің браузеріңізде сақталады. Мұнда үй мекенжайы, телефон нөмірі, бағалар мен құжаттар жоқ — тек көпшілікпен бөлісуге дайын ақпарат қана.",
+    "privacy.text": "Бұл сайт жеке деректерді жинамайды, аналитика мен жарнамалық cookie қолданбайды. Таңдалған тіл тек сіздің браузеріңізде сақталады. InfinityFree хостингі боттардан қорғау үшін «__test» техникалық cookie файлын орнатады, ал қаріптер Google Fonts-тан жүктеледі. Мұнда үй мекенжайы, телефон нөмірі, бағалар мен құжаттар жоқ — тек көпшілікпен бөлісуге дайын ақпарат қана.",
 
         "img.avatar": "Диана Абдрахманның портреті",
     "gal.title": "Сәттер",
@@ -134,6 +135,7 @@ window.I18N = {
     "nav.experience": "Опыт",
     "nav.projects": "Проекты",
     "nav.plans": "Планы",
+    "nav.moments": "Моменты",
     "nav.contact": "Контакты",
 
     "hero.eyebrow": "Привет, я Диана · студентка 3 курса KBTU",
@@ -222,7 +224,7 @@ window.I18N = {
     "contact.text": "Пишите по поводу проектов, стартапов или стажировок — с радостью отвечу.",
 
     "privacy.title": "Конфиденциальность",
-    "privacy.text": "Этот сайт не собирает персональные данные и не использует cookies. Выбранный язык хранится только в вашем браузере. Здесь нет домашнего адреса, телефона, оценок и документов — только то, чем я готова делиться публично.",
+    "privacy.text": "Этот сайт не собирает персональные данные и не использует аналитику или рекламные cookies. Выбранный язык хранится только в вашем браузере. Хостинг InfinityFree ставит технический cookie «__test» для защиты от ботов, а шрифты загружаются с Google Fonts. Здесь нет домашнего адреса, телефона, оценок и документов — только то, чем я готова делиться публично.",
 
         "img.avatar": "Портрет Дианы Абдрахман",
     "gal.title": "Моменты",
@@ -254,6 +256,7 @@ window.I18N = {
     "nav.experience": "Experience",
     "nav.projects": "Projects",
     "nav.plans": "Plans",
+    "nav.moments": "Moments",
     "nav.contact": "Contact",
 
     "hero.eyebrow": "Hi, I'm Diana · third-year student at KBTU",
@@ -342,7 +345,7 @@ window.I18N = {
     "contact.text": "Write to me about projects, startups or internships — I'll be happy to reply.",
 
     "privacy.title": "Privacy",
-    "privacy.text": "This site collects no personal data and uses no cookies. Your chosen language is stored only in your browser. There is no home address, phone number, grades or documents here — only what I'm comfortable sharing publicly.",
+    "privacy.text": "This site collects no personal data and uses no analytics or advertising cookies. Your chosen language is stored only in your browser. The InfinityFree host sets a technical “__test” cookie to block bots, and fonts are loaded from Google Fonts. There is no home address, phone number, grades or documents here — only what I'm comfortable sharing publicly.",
 
         "img.avatar": "Portrait of Diana Abdrakhman",
     "gal.title": "Moments",
